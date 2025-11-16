@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <style>
+        body {
+            text-align: center;
+            padding: 50px;
+            background-color: rgba(181, 181, 247, 0.877);
+            font-family: sans-serif;
+        }
+
+        h1 {
+            color: white;
+            text-shadow: 3px 3px 5px blue;
+            font-size: 40px;
+            text-align: center;
+            margin: 20px 0px;
+        }
+
+        button {
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 20px;
+            padding: 6px;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            box-shadow: 0px 0px 6px 2px rgba(204, 204, 253, 0.932);
+            font-weight: bold;
+        }
+
+        .main {
+            background-color: rgba(148, 148, 238, 0.795);
+            width: 400px;
+            min-height: 500px;
+            margin: 0px auto;
+            box-shadow: 0px 0px 10px 10px rgb(225, 225, 250);
+        }
+
+        .main:hover {
+            background-color: rgb(225, 225, 250);
+            box-shadow: 0px 0px 10px 10px rgba(148, 148, 238, 0.795);
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        #todo {
+            width: 180px;
+            margin: 20px auto;
+            padding: 5px;
+            color: white;
+        }
+
+        #todo:focus {
+            background-color: rgb(181, 227, 248);
+            outline: 1px solid rgb(246, 252, 246);
+            border: 1px solid rgb(246, 252, 246);
+
+        }
+
+        #todo:focus::placeholder {
+            color: rgb(255, 255, 255);
+        }
+
+        .green {
+            background-color: rgb(36, 214, 36);
+        }
+
+        .green:hover {
+            background-color: rgb(19, 179, 19);
+        }
+
+        .red {
+            background-color: rgb(243, 79, 79);
+        }
+
+        .red:hover {
+            background-color: rgb(177, 16, 16);
+        }
+
+        .white {
+            color: rgb(54, 54, 54);
+            padding: 5px;
+            box-shadow: 0px 0px 4px 2px rgba(253, 243, 243, 0.822);
+            border-radius: 4px;
+        }
+
+        #list {
+            color: rgb(37, 36, 36);
+        }
+
+        #logoutBtn{
+            background-color: rgba(148, 148, 238, 0.795);
+            padding: 10px 20px;
+            border-radius: 20px;
+            box-shadow: 0px 0px 10px 10px rgb(225, 225, 250);
+
+        }
+        #logoutBtn:hover{
+            color: rgba(148, 148, 238, 0.795);
+            background-color: rgb(225, 225, 250);
+            padding: 10px 20px;
+            border-radius: 20px;
+            box-shadow: 0px 0px 10px 10px rgba(148, 148, 238, 0.795);
+        }
+
+    </style>
+</head>
+
+<body>
+    <h1>Welcome to your Dashboard</h1>
+    <p id="welcomeMessage"></p>
+
+    <h1>Todo List</h1>
+    <div class="main">
+        <div class="container">
+            <input type="text" placeholder="Enter todo Here" id="todo" onkeydown="addTodoEnter(event)" />
+            <button onclick="addTodo()" class="green">ADD TODO</button>
+            <button onclick="deleteAll()" class="red">DELETE ALL</button>
+        </div>
+        <ul class="list" id="list"></ul>
+    </div>
+
+    <button id="logoutBtn">Logout</button>
+
+    <script src="dashboard.js"></script>
+</body>
+
+</html>
